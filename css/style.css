@@ -173,3 +173,90 @@ th {
   padding: 1rem;
   margin-bottom: 1.5rem;
 }
+/* About page: photo beside the text on desktop */
+.profile {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.profile-photo {
+  width: 200px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+}
+
+.profile-text {
+  flex: 1;
+  min-width: 0;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 0.75rem;
+}
+
+dd {
+  margin: 0 0 0 1rem;
+}
+
+/* Contact page: readable form fields */
+input,
+textarea {
+  font: inherit;
+  width: 100%;
+  max-width: 32rem;
+  padding: 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+input:focus,
+textarea:focus {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+button {
+  font: inherit;
+  padding: 0.6rem 1.2rem;
+  background: var(--color-primary);
+  color: var(--color-bg);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Phone layout: stack the About and Contact layouts */
+@media (max-width: 600px) {
+  .profile {
+    flex-direction: column;
+  }
+
+  .profile-photo {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  input,
+  textarea {
+    max-width: 100%;
+  }
+}
+
+/* Reduced motion: turn off hover transitions and transforms */
+@media (prefers-reduced-motion: reduce) {
+  nav a,
+  button {
+    transition: none;
+    transform: none;
+  }
+}
