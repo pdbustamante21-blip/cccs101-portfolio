@@ -32,3 +32,15 @@ a:focus-visible, button:focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 2px;
 }
+
+pre {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+}

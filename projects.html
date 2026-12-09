@@ -42,6 +42,48 @@
   <p><strong>What I did:</strong> I designed a flowchart for a municipal water billing system. ...</p>
   <p><strong>What I learned:</strong> I learned that tiered billing works in layers. ...</p>
 </article>
+<article class="card">
+  <h3>Water Billing Algorithm (Pseudocode)</h3>
+  <p class="artifact-meta">Source: Laboratory Learning Task 2, Problem Set 1 · Type: Pseudocode · Skills: algorithm design, selection logic</p>
+
+  <pre><code>ALGORITHM CalculateWaterConsumptionBill
+  BEGIN
+    INPUT consumption
+    INPUT is_senior
+    SET base_fee &lt;- 120.00
+    SET surcharge &lt;- 35.00
+    SET tier_1_charge &lt;- 0.00
+    SET tier_2_charge &lt;- 0.00
+    SET tier_3_charge &lt;- 0.00
+
+    IF consumption &lt;= 10 THEN
+      SET tier_1_charge &lt;- 0.00
+    ELSE IF consumption &lt;= 20 THEN
+      SET tier_1_charge &lt;- (consumption - 10) * 18.50
+    ELSE IF consumption &lt;= 35 THEN
+      SET tier_1_charge &lt;- 10 * 18.50
+      SET tier_2_charge &lt;- (consumption - 20) * 24.00
+    ELSE
+      SET tier_1_charge &lt;- 10 * 18.50
+      SET tier_2_charge &lt;- 15 * 24.00
+      SET tier_3_charge &lt;- (consumption - 35) * 32.00
+    ENDIF
+
+    SET consumption_bill &lt;- base_fee + tier_1_charge + tier_2_charge + tier_3_charge
+
+    IF is_senior == TRUE THEN
+    SET discount_amount &lt;- consumption_bill * 0.05
+    ELSE
+      SET discount_amount &lt;- 0.00
+    ENDIF
+
+    SET final_bill &lt;- consumption_bill - discount_amount + surcharge
+    DISPLAY "Final Bill: PHP ", final_bill
+  END</code></pre>
+
+    <p><strong>What I did:</strong> I wrote the step-by-step pseudocode for the same water billing system. It sets the fixed fees, uses a chain of IF and ELSE IF checks to find the charge for each consumption tier, applies the 5% senior discount when it is needed, and displays the final bill.</p>
+    <p><strong>What I learned:</strong> WRITE YOUR SENTENCE HERE.</p>
+</article>
 
   <section id="systems-cli">
     <h2>Systems and Command Line</h2>
