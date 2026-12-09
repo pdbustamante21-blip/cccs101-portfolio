@@ -1,0 +1,7 @@
+# Windows system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings that are personal to each computer
+.vscode/
