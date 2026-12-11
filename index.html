@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Bustamante E-Portfolio</title>
+  <title>Home | Bustamante, Paul Daniel B. E-Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -23,28 +23,60 @@
   </header>
 
   <main id="main-content">
-    <h1>Welcome to My E-Portfolio</h1>
-    <p>
-      I am Paul Daniel Bustamante, a first-year Computer Science student.
-      This e-portfolio brings together what I built and learned in
-      CCCS 101: my computational thinking work, my research on how
-      computing is used in the real world, and my reflections on being
-      a responsible digital citizen.
-    </p>
-
-    <section>
-      <h2>What You Will Find Here</h2>
-      <ul>
-        <li><a href="about.html">About</a>: who I am, my program, and my skills</li>
-        <li><a href="projects.html">Projects</a>: flowcharts, pseudocode, and command-line and networking work, with what I learned</li>
-        <li><a href="domains.html">Domains</a>: how computing is used in two fields, one emerging technology, and a local need in Nabua</li>
-        <li><a href="reflections.html">Reflections</a>: my thoughts on digital citizenship and my growth</li>
-        <li><a href="contact.html">Contact</a>: how to reach me</li>
-      </ul>
+    <section class="hero-panel" aria-labelledby="home-heading">
+      <p class="artifact-meta">BSCS 1A // CCCS 101 // CSPC</p>
+      <h1 id="home-heading">Welcome to My E-Portfolio</h1>
+      <p>
+        I am Paul Daniel Bustamante, a first-year Computer Science student.
+        This e-portfolio brings together what I built and learned in
+        CCCS 101: my computational thinking work, my research on how
+        computing is used in the real world, and my reflections on being
+        a responsible digital citizen.
+      </p>
     </section>
+
+    <section aria-labelledby="sections-heading">
+      <h2 id="sections-heading">Portfolio Sections</h2>
+      <div class="section-grid">
+        <article class="card">
+          <h3><a href="about.html">About</a></h3>
+          <p>Who I am, my program, my skills, and my learning goals.</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="projects.html">Projects</a></h3>
+          <p>Flowcharts, pseudocode, and command-line and networking work, with what I learned.</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="domains.html">Domains</a></h3>
+          <p>How computing is used in two fields, one emerging technology, and a local need in Nabua.</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="reflections.html">Reflections</a></h3>
+          <p>My thoughts on digital citizenship and my growth across the course.</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="contact.html">Contact</a></h3>
+          <p>Direct channels and a message form to reach me.</p>
+        </article>
+      </div>
+    </section>
+
+    <aside aria-labelledby="focus-heading">
+      <h2 id="focus-heading">Current Focus</h2>
+      <p>
+        CCCS 101 artifacts and problem-solving: breaking problems down with
+        flowcharts and pseudocode, building structured command-line tools in
+        Python, and practicing networking and system fundamentals.
+      </p>
+    </aside>
   </main>
 
   <footer>
+    <p class="footer-quote" lang="ja">知識は力ではない。使い方を知ってこそ、力になる。</p>
     <p>&copy; 2026 Paul Daniel B. Bustamante</p>
   </footer>
 </body>

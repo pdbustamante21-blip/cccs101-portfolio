@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Bustamante E-Portfolio</title>
+  <title>Contact | Bustamante, Paul Daniel B. E-Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -23,41 +23,44 @@
   </header>
 
   <main id="main-content">
-    <h1>Contact Me</h1>
+    <h1>Contact</h1>
 
-    <section>
-      <h2>Send a Message</h2>
-      <form action="#" method="post">
-        <p>
-          <label for="name">Full name</label><br>
-          <input type="text" id="name" name="name" required>
-        </p>
-        <p>
-          <label for="email">Email</label><br>
-          <input type="email" id="email" name="email" required>
-        </p>
-        <p>
-          <label for="message">Message</label><br>
-          <textarea id="message" name="message" rows="5" required></textarea>
-        </p>
-        <button type="submit">Send message</button>
-      </form>
-    </section>
+    <div class="contact-grid">
+      <section class="card" aria-labelledby="send-message-heading">
+        <h2 id="send-message-heading">Send a Message</h2>
+        <form action="#" method="post">
+          <p>
+            <label for="name">Full name</label><br>
+            <input type="text" id="name" name="name" required>
+          </p>
+          <p>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" required>
+          </p>
+          <p>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </p>
+          <button type="submit">Send message</button>
+        </form>
+      </section>
 
-    <aside>
-      <h2>Other Ways to Reach Me</h2>
-      <ul>
-        <li>
-          <a href="mailto:pdbustamante21@gmail.com">Email me at pdbustamante21@gmail.com</a>
-        </li>
-        <li>
-          <a href="https://github.com/pdbustamante21-blip" target="_blank" rel="noopener noreferrer">Visit my GitHub profile</a>
-        </li>
-      </ul>
-    </aside>
+      <aside aria-labelledby="channels-heading">
+        <h2 id="channels-heading">Direct Channels</h2>
+        <ul>
+          <li>
+            <a href="mailto:pdbustamante21@gmail.com">Email me at pdbustamante21@gmail.com</a>
+          </li>
+          <li>
+            <a href="https://github.com/pdbustamante21-blip" target="_blank" rel="noopener noreferrer">Visit my GitHub profile</a>
+          </li>
+        </ul>
+      </aside>
+    </div>
   </main>
 
   <footer>
+    <p class="footer-quote" lang="ja">知識は力ではない。使い方を知ってこそ、力になる。</p>
     <p>&copy; 2026 Paul Daniel B. Bustamante</p>
   </footer>
 </body>
