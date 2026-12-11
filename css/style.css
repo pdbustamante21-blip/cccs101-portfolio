@@ -1,13 +1,14 @@
 :root {
-  --color-primary: #12355b;
-  --color-accent: #b83a14;
-  --color-ochre: #8a6216;
-  --color-text: #111827;
-  --color-bg: #faf8f5;
-  --color-surface: #f2ede4;
-  --color-surface-alt: #e7e0d3;
-  --color-border: #9aa5b4;
-  --radius: 6px;
+  --color-primary: #d62828;
+  --color-accent: #e63946;
+  --color-steel: #64748b;
+  --color-text: #f1f5f9;
+  --color-text-muted: #cbd5e1;
+  --color-bg: #0b0e14;
+  --color-surface: #131822;
+  --color-surface-alt: #1b2230;
+  --color-border: #334155;
+  --radius: 2px;
 }
 
 *,
@@ -17,22 +18,22 @@
 }
 
 body {
-  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Segoe UI", Arial, sans-serif;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
   color: var(--color-text);
   background: var(--color-bg);
-  border-top: 5px solid var(--color-accent);
+  border-top: 4px solid var(--color-primary);
   margin: 0;
   line-height: 1.65;
 }
 
 a {
-  color: var(--color-primary);
+  color: #f87171;
   font-weight: 600;
   overflow-wrap: anywhere;
 }
 
 a:hover {
-  color: var(--color-accent);
+  color: #ffffff;
 }
 
 .skip-link {
@@ -47,15 +48,15 @@ a:hover {
   background: var(--color-primary);
   color: #ffffff;
   padding: 0.55rem 1rem;
-  border: 2px solid var(--color-accent);
+  border: 2px solid #ffffff;
   border-radius: var(--radius);
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 700;
 }
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--color-accent);
+  outline: 3px solid var(--color-primary);
   outline-offset: 2px;
 }
 
@@ -67,6 +68,7 @@ pre {
   border-radius: var(--radius);
   padding: 1rem;
   overflow-x: auto;
+  max-width: 100%;
 }
 
 code {
@@ -84,8 +86,9 @@ header {
   margin: 0 0 0.5rem;
   font-size: 1.25rem;
   font-weight: 700;
-  letter-spacing: 0.03em;
-  color: var(--color-primary);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #ffffff;
 }
 
 nav ul {
@@ -100,16 +103,18 @@ nav ul {
 nav a {
   display: block;
   padding: 0.45rem 0.85rem;
-  border: 1px solid transparent;
+  border: 1px solid var(--color-border);
   border-radius: var(--radius);
   text-decoration: none;
+  color: var(--color-text);
+  background: var(--color-surface-alt);
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
 nav a:hover {
-  background: var(--color-surface-alt);
-  border-color: var(--color-ochre);
-  color: var(--color-accent);
+  background: var(--color-surface);
+  border-color: var(--color-primary);
+  color: #ffffff;
 }
 
 nav a.active {
@@ -125,35 +130,37 @@ main {
 }
 
 h1 {
-  color: var(--color-primary);
-  border-bottom: 2px solid var(--color-accent);
-  padding-bottom: 0.4rem;
-  letter-spacing: 0.02em;
+  color: #ffffff;
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 0.45rem;
+  letter-spacing: 0.03em;
 }
 
 h2 {
-  color: var(--color-primary);
-  border-left: 4px solid var(--color-ochre);
+  color: #ffffff;
+  border-left: 4px solid var(--color-primary);
   padding-left: 0.65rem;
 }
 
 section {
   margin-bottom: 2rem;
+  min-width: 0;
 }
 
 aside {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-top: 4px solid var(--color-primary);
+  border-top: 3px solid var(--color-primary);
   border-radius: var(--radius);
   padding: 1rem 1.15rem;
   margin-bottom: 2rem;
+  min-width: 0;
 }
 
 footer {
   border-top: 2px solid var(--color-primary);
   background: var(--color-surface);
-  color: var(--color-text);
+  color: var(--color-text-muted);
   padding: 1rem;
   text-align: center;
 }
@@ -161,7 +168,7 @@ footer {
 .card {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-top: 3px solid var(--color-primary);
+  border-left: 4px solid var(--color-primary);
   border-radius: var(--radius);
   padding: 1.1rem;
   margin-bottom: 1.5rem;
@@ -170,16 +177,19 @@ footer {
 
 .artifact-meta {
   font-size: 0.9rem;
-  font-style: italic;
   font-weight: 700;
-  color: var(--color-accent);
+  letter-spacing: 0.02em;
+  color: #fca5a5;
 }
 
 figure {
   margin: 1rem 0;
+  min-width: 0;
 }
 
+/* Responsive image scaling helper */
 figure img {
+  display: block;
   max-width: 100%;
   height: auto;
   border: 1px solid var(--color-border);
@@ -188,7 +198,7 @@ figure img {
 
 figcaption {
   font-size: 0.9rem;
-  color: var(--color-text);
+  color: var(--color-text-muted);
   margin-top: 0.5rem;
 }
 
@@ -196,14 +206,14 @@ table {
   width: 100%;
   border-collapse: collapse;
   margin: 1rem 0;
-  background: var(--color-bg);
+  background: var(--color-surface);
 }
 
 caption {
   font-weight: 700;
   text-align: left;
   padding-bottom: 0.5rem;
-  color: var(--color-primary);
+  color: #ffffff;
 }
 
 th,
@@ -216,24 +226,30 @@ td {
 
 th {
   background: var(--color-surface-alt);
-  color: var(--color-primary);
+  color: #ffffff;
   font-weight: 700;
 }
 
 .reflection {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-left: 6px solid var(--color-accent);
+  border-left: 5px solid var(--color-primary);
   border-radius: var(--radius);
   padding: 1rem 1.15rem;
   margin-bottom: 1.5rem;
+  min-width: 0;
 }
 
 .profile {
   display: flex;
   gap: 1.5rem;
   align-items: flex-start;
-  margin-bottom: 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-primary);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
 }
 
 .profile-photo {
@@ -249,33 +265,45 @@ th {
   min-width: 0;
 }
 
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-grid .card {
+  margin-bottom: 0;
+}
+
 dt {
   font-weight: 700;
-  color: var(--color-primary);
+  color: #fca5a5;
   margin-top: 0.75rem;
 }
 
 dd {
   margin: 0 0 0 1rem;
+  color: var(--color-text);
 }
 
 input,
 textarea {
   font: inherit;
   color: var(--color-text);
-  background: #ffffff;
+  background: var(--color-surface-alt);
   width: 100%;
   max-width: 32rem;
   padding: 0.65rem;
-  border: 1.5px solid var(--color-primary);
+  border: 1.5px solid var(--color-border);
   border-radius: var(--radius);
 }
 
 input:focus,
 textarea:focus {
-  outline: 3px solid var(--color-accent);
+  outline: 3px solid var(--color-primary);
   outline-offset: 2px;
-  border-color: var(--color-accent);
+  border-color: var(--color-primary);
 }
 
 button {
@@ -291,8 +319,8 @@ button {
 }
 
 button:hover {
-  background: var(--color-accent);
-  border-color: var(--color-accent);
+  background: #991b1b;
+  border-color: #ffffff;
 }
 
 @media (max-width: 600px) {
@@ -308,6 +336,10 @@ button:hover {
   input,
   textarea {
     max-width: 100%;
+  }
+  
+  .about-grid {
+    grid-template-columns: 1fr;
   }
 }
 
