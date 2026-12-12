@@ -1,5 +1,5 @@
 :root {
-  --color-primary: #c84b31;
+  --color-primary: #bf3b22;
   --color-accent: #e0a96d;
   --color-warm-text: #e6d5c1;
   --color-steel: #64748b;
@@ -275,10 +275,16 @@ button,
 
 button:hover,
 .btn-link:hover {
-  background: #b03d25;
+  background: #a4301b;
   border-color: var(--color-accent);
   color: #ffffff;
   transform: translateY(-1px);
+}
+
+.form-note {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
 }
 
 .hero-panel {
